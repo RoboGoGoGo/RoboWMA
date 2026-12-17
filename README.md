@@ -4,7 +4,7 @@
 
 A curated guide to robot world-model-action (WMA) and world-action model (WAM) research, with related predictive models, latent planning and learned simulation components.
 
-**11 curated projects and resources.** Source review: **2026-12-17**. Read the [project reviews and findings](reviews/2026-12-17.md), with [exact source revisions](reviews/sources.json).
+**12 curated projects and resources.** Source review: **2026-12-17**. Read the [project reviews and findings](reviews/2026-12-17.md), with [exact source revisions](reviews/sources.json). See the [research expansion](reviews/2026-12-17-round-2.md) for additional project reviews.
 
 Categories distinguish models that jointly produce actions and predicted futures, models used by a planner, and video/representation components. A video generator alone is not a robot controller. WMA and WAM are publisher terminology; entry descriptions state the actual action interface. General reactive language-conditioned policies are covered in RoboVLA.
 
@@ -17,6 +17,7 @@ Categories distinguish models that jointly produce actions and predicted futures
 - [Future-feature-conditioned policies](#future-feature-conditioned-policies)
 - [World generation and simulation components](#world-generation-and-simulation-components)
 - [Resources with noncommercial terms](#resources-with-noncommercial-terms)
+- [Observation rewriting for frozen policies](#observation-rewriting-for-frozen-policies)
 - [Choosing a resource](#choosing-a-resource)
 - [Related directories](#related-directories)
 - [Review and licensing](#review-and-licensing)
@@ -56,6 +57,12 @@ Categories distinguish models that jointly produce actions and predicted futures
 | Project · official source | What it provides | Available artifacts and conditions |
 |---|---|---|
 | [UnifoLM-WMA-0](https://github.com/unitreerobotics/unifolm-world-model-action) | World-model-action framework for learned simulation and action-head policy enhancement. | Training/inference code and model links; the root license is noncommercial and share-alike. Inspect weights/data terms separately. [CC BY-NC-SA 4.0](https://github.com/unitreerobotics/unifolm-world-model-action/blob/3e198de68de55f93f24b3ad623dd499390aaee45/LICENSE). |
+
+## Observation rewriting for frozen policies
+
+| Project · official source | What it provides | Available artifacts and conditions |
+|---|---|---|
+| [World-as-Prompt](https://github.com/EmbodiedCity/WAP.code) | Generates robot camera observations from appearance references, current simulator depth and a scene prompt for a frozen downstream policy. | Single-frame inference for a specific 38B RoboTwin checkpoint; separate IBQ vision tokenizer, multi-GPU memory budget and original policy are required. [Source terms](https://github.com/EmbodiedCity/WAP.code); a root license file was not confirmed. |
 
 ## Choosing a resource
 

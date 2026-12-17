@@ -246,6 +246,31 @@
           "sha256": "ca08f1b921733a34841bec5d6d58933e489c1f5c79389e2c633197c255a874ef"
         }
       ]
+    },
+    {
+      "project": "World-as-Prompt",
+      "category": "Observation rewriting for frozen policies",
+      "repository": "https://github.com/EmbodiedCity/WAP.code",
+      "sourceRevision": "95d1f1daf69498e4d912360242d608e79fb6a87d",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/EmbodiedCity/WAP.code/blob/95d1f1daf69498e4d912360242d608e79fb6a87d/README.md",
+          "sha256": "62b9a044a55e01e99adde98b1d5e87a8c7291f4b611ccbc4d4cbb73484420a76"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "EmbodiedCity/WAP",
+        "commit": "f233923daed6b554fa2c3070f49c6eddf3c445de",
+        "gated": false,
+        "license": "apache-2.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/EmbodiedCity/WAP/raw/f233923daed6b554fa2c3070f49c6eddf3c445de/README.md",
+        "sha256": "fe7395bdccb57aa255e3218debeff7a8ea53d19b7a5ba89b222857cc9abb7eab"
+      }
     }
   ]
 }
