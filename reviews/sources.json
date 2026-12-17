@@ -496,6 +496,106 @@
         "url": "https://huggingface.co/facebook/jepa-wms/raw/9b9c41ef249466630dbf1a20e78391865d07b3b9/README.md",
         "sha256": "af6ced654e1123ac9a3bc17c9397003236e7acbeea5033c958afa94408e4f3bf"
       }
+    },
+    {
+      "project": "Genie Envisioner V1",
+      "category": "Joint world and action models",
+      "repository": "https://github.com/AgibotTech/Genie-Envisioner-V1",
+      "sourceRevision": "d41358f7548f2cd9fc4b79fcdf7d86d15a8d7b1e",
+      "defaultBranch": "master",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/AgibotTech/Genie-Envisioner-V1/blob/d41358f7548f2cd9fc4b79fcdf7d86d15a8d7b1e/README.md",
+          "sha256": "496b1613a87c64643550a8cd6ed212f77823eb7d30301f6b1a84a31ca63023ee"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "agibot-world/Genie-Envisioner",
+        "commit": "797c0676521df1c9e6ff7f78d7e96b1d0a2b44c5",
+        "gated": false,
+        "license": null,
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/agibot-world/Genie-Envisioner/raw/797c0676521df1c9e6ff7f78d7e96b1d0a2b44c5/README.md",
+        "sha256": "e4570ba290e700318b4689ec0e43bc56bcb0ca4dc6cd63ea73e2ddc56a43107b"
+      }
+    },
+    {
+      "project": "GE-Sim V2",
+      "category": "World generation and simulation components",
+      "repository": "https://github.com/AgibotTech/GE-Sim-V2",
+      "sourceRevision": "508c60f1a737a54ad2aaa974e63489c7f0c1b1a2",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/AgibotTech/GE-Sim-V2/blob/508c60f1a737a54ad2aaa974e63489c7f0c1b1a2/README.md",
+          "sha256": "230a712cb71ea8650c57e5ad107402817eabcf2f3111cedcf8f95045e48c43c8"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/AgibotTech/GE-Sim-V2/blob/508c60f1a737a54ad2aaa974e63489c7f0c1b1a2/LICENSE",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "agibot-world/Genie-Envisioner-Sim-v2.0",
+        "commit": "65bce46a20966507be85e4d33359e5cc3c7d7751",
+        "gated": false,
+        "license": null,
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/agibot-world/Genie-Envisioner-Sim-v2.0/raw/65bce46a20966507be85e4d33359e5cc3c7d7751/README.md",
+        "sha256": "0562fe4e9bce46ef3a8b9e1cc0881e93e6569dbaf5f14cda7904cf2d0722dbd7"
+      }
+    },
+    {
+      "project": "Ctrl-World",
+      "category": "World generation and simulation components",
+      "repository": "https://github.com/Robert-gyj/Ctrl-World",
+      "sourceRevision": "99fb20683fd79dfa6d0c6feb9d49c6c55eecd50d",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "readme.md",
+          "url": "https://github.com/Robert-gyj/Ctrl-World/blob/99fb20683fd79dfa6d0c6feb9d49c6c55eecd50d/readme.md",
+          "sha256": "8240c328dfa3dbf8f24b641eb933f628f0366eaca7bd3248852189f771693278"
+        },
+        {
+          "path": "LICENSE.txt",
+          "url": "https://github.com/Robert-gyj/Ctrl-World/blob/99fb20683fd79dfa6d0c6feb9d49c6c55eecd50d/LICENSE.txt",
+          "sha256": "6f4b58b0ca0f41d51df6c24b03cb2844edc32a23b88d8afb8d0a25f629525f3e"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "yjguo/Ctrl-World",
+        "commit": "8cf814693f411962dc866a2ddb5b785afd17a93a",
+        "gated": false,
+        "license": "mit",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/yjguo/Ctrl-World/raw/8cf814693f411962dc866a2ddb5b785afd17a93a/README.md",
+        "sha256": "2af7e05e4dbc87f5074fc7d65d56b6beddcc4b09002430312b96113a9fbd9605"
+      }
+    },
+    {
+      "project": "RoboDreamer",
+      "category": "World generation and simulation components",
+      "repository": "https://github.com/rainbow979/robodreamer",
+      "sourceRevision": "62aeebc8d892efae1eb46d7ff087574b3339dad8",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/rainbow979/robodreamer/blob/62aeebc8d892efae1eb46d7ff087574b3339dad8/README.md",
+          "sha256": "d33b71ac875a0a841f024051ea50baeec87de54aebf3c950c0919cac0f431373"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
     }
   ]
 }
