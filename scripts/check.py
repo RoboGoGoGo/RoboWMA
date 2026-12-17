@@ -2,6 +2,7 @@
 """Offline structural checks for the curated directory; Python 3 standard library only."""
 from pathlib import Path
 import re
+import json
 import subprocess
 
 root = Path(__file__).resolve().parents[1]
@@ -29,3 +30,20 @@ for file in ["LICENSE", "LICENSE-APACHE", "LICENSING.md", "CONTRIBUTING.md", ".g
 assert not (root / ".github/workflows").exists(), "Use local validation; no GitHub Actions workflows"
 subprocess.run(["git", "diff", "--check"], cwd=root, check=True)
 print(f"Verified {len(rows)} unique entries, table columns, local links and contribution files.")
+
+review = json.loads((root / "reviews/sources.json").read_text())
+assert review["schemaVersion"] == 1
+seen = set()
+for project in review["projects"]:
+    assert project["project"] not in seen, "Duplicate reviewed project"
+    seen.add(project["project"])
+    assert re.fullmatch(r"[a-f0-9]{40}", project["sourceRevision"]), project["project"]
+    assert project["files"], project["project"]
+    for source in project["files"]:
+        assert re.fullmatch(r"[a-f0-9]{64}", source["sha256"]), source["path"]
+        assert project["sourceRevision"] in source["url"], source["path"]
+    if "modelCard" in project:
+        card = project["modelCard"]
+        assert re.fullmatch(r"[a-f0-9]{40}", card["commit"]), card["model"]
+        assert re.fullmatch(r"[a-f0-9]{64}", card["sha256"]), card["model"]
+print(f"Verified {len(seen)} historical review records and pinned source identities.")

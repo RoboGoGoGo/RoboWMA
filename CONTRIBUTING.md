@@ -24,6 +24,12 @@ Use the existing three-column table format:
 
 Link to upstream media instead of uploading files by default. Do not contribute credentials, unpublished material, downloaded weights or third-party assets without permission. Disclose affiliations when suggesting your own project; self-submissions use the same review criteria.
 
+## Research and review evidence
+
+Read the [project reviews](reviews/2026-12-17.md) for examples of substantive review. Confirm the official publisher and exact revision, artifact availability, dependencies, input/output contracts, licensing scope and the conditions behind any evaluation claim. Check model cards independently of code licenses. A badge or README claim can conflict with a license file; preserve the disagreement instead of guessing.
+
+Include the sources and revision in your PR. Maintainers can help update `reviews/sources.json`; a small correction does not require re-reviewing every project. Historical review dates describe the evidence checked at that time.
+
 ## Validate locally
 
 Python 3 is the only requirement; the structural check runs offline:
