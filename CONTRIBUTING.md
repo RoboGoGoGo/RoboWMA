@@ -1,0 +1,46 @@
+# Contributing to RoboWMA
+
+Welcome! Suggest projects, improve descriptions, fix links, clarify licensing or improve category organization. A one-line correction is a useful contribution. You can edit the README directly on GitHub and open a pull request, or start with an issue if you are unsure where a resource belongs.
+
+## Scope
+
+A curated guide to robot world-model-action (WMA) and world-action model (WAM) research, with related predictive models, latent planning and learned simulation components.
+
+Categories distinguish models that jointly produce actions and predicted futures, models used by a planner, and video/representation components. A video generator alone is not a robot controller. WMA and WAM are publisher terminology; entry descriptions state the actual action interface. General reactive language-conditioned policies are covered in RoboVLA.
+
+## Add or update an entry
+
+1. Search the README for the project first. Prefer updating its existing entry; cross-link related catalogs when appropriate.
+2. Use the official publisher repository or project page as the primary link. Put the entry in the most specific section, alphabetically where practical.
+3. Write one factual sentence about what the resource provides and one short artifact/conditions note. Avoid promotional claims, unexplained rankings and copied abstracts.
+4. Identify the available artifact: design files, SDK, training code, checkpoints, dataset, paper/project page or deployed integration. Link evidence and applicable license notices. Label gated access, missing artifacts and unknown terms explicitly. Code, weights, designs and data can have separate licenses.
+5. Verify the links, update the project count when adding/removing an entry, and record the date and sources you checked in the PR. Update the README review date only for material you actually inspected; describe partial reviews explicitly.
+
+Use the existing three-column table format:
+
+```markdown
+| [Project name](official HTTPS URL) | What it provides. | Artifact availability; link the upstream license and note important conditions. |
+```
+
+Link to upstream media instead of uploading files by default. Do not contribute credentials, unpublished material, downloaded weights or third-party assets without permission. Disclose affiliations when suggesting your own project; self-submissions use the same review criteria.
+
+## Validate locally
+
+Python 3 is the only requirement; the structural check runs offline:
+
+```sh
+python3 scripts/check.py
+git diff --check
+```
+
+Also open the changed links and inspect the Markdown table in GitHub preview. The script checks structure and consistency; it does not verify remote claims or licenses for you. No GitHub Actions workflow is needed.
+
+## Pull request review
+
+Use the PR template to describe the change, official sources and review date. Maintainers check scope, factual wording, availability, licensing and duplication. Changes are reviewed before merge. Website imports use reviewed, published commits; merging a PR does not immediately deploy the website.
+
+For errors or broken links, use the correction issue template. Be respectful of contributors and upstream authors; discuss technical evidence and propose concrete improvements. Git history and GitHub's contributor list retain contribution credit.
+
+## Contribution license
+
+Submit original prose under CC BY 4.0 and original code under Apache 2.0, as described in [LICENSING.md](LICENSING.md). Keep third-party notices and attribution. No separate contributor agreement is required.
