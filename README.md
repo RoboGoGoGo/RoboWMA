@@ -4,7 +4,7 @@
 
 A curated guide to robot world-model-action (WMA) and world-action model (WAM) research, with related predictive models, latent planning and learned simulation components.
 
-**12 curated projects and resources.** Source review: **2026-12-17**. Read the [project reviews and findings](reviews/2026-12-17.md), with [exact source revisions](reviews/sources.json). See the [research expansion](reviews/2026-12-17-round-2.md) for additional project reviews.
+**20 curated projects and resources.** Source review: **2026-12-17**. Read the [project reviews and findings](reviews/2026-12-17.md), with [exact source revisions](reviews/sources.json). See the [research expansion](reviews/2026-12-17-round-2.md) for additional project reviews.
 
 Categories distinguish models that jointly produce actions and predicted futures, models used by a planner, and video/representation components. A video generator alone is not a robot controller. WMA and WAM are publisher terminology; entry descriptions state the actual action interface. General reactive language-conditioned policies are covered in RoboVLA.
 
@@ -18,6 +18,9 @@ Categories distinguish models that jointly produce actions and predicted futures
 - [World generation and simulation components](#world-generation-and-simulation-components)
 - [Resources with noncommercial terms](#resources-with-noncommercial-terms)
 - [Observation rewriting for frozen policies](#observation-rewriting-for-frozen-policies)
+- [Runtime modes and efficient world-action policies](#runtime-modes-and-efficient-world-action-policies)
+- [Predictive representation supervision for policies](#predictive-representation-supervision-for-policies)
+- [World-model-generated experience](#world-model-generated-experience)
 - [Choosing a resource](#choosing-a-resource)
 - [Related directories](#related-directories)
 - [Review and licensing](#review-and-licensing)
@@ -26,9 +29,11 @@ Categories distinguish models that jointly produce actions and predicted futures
 
 | Project · official source | What it provides | Available artifacts and conditions |
 |---|---|---|
+| [Cosmos Policy](https://github.com/NVlabs/cosmos-policy) | Video-model policy producing robot actions, predicted observations/proprioception and a future-state value for optional planning. | Source, setup guide and model collection; base policy inference and best-of-N planning use different sampling and hardware budgets. [Apache-2.0 source](https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/LICENSE). |
 | [DreamZero](https://github.com/dreamzero0/dreamzero) | World-action model jointly predicting robot actions and future video from observations and instructions. | Code and checkpoint links; reviewed [DreamZero-DROID weights](https://huggingface.co/GEAR-Dreams/DreamZero-DROID) declare CC BY-NC 4.0, independently of the [Apache-2.0 code license](https://github.com/dreamzero0/dreamzero/blob/main/LICENSE). Check other releases individually. |
 | [LingBot-VA](https://github.com/Robbyant/lingbot-va) | Autoregressive video/action framework using causal world modeling for robot control. | Base and post-trained checkpoints; match shared-backbone attention mode, history and task-specific inference interface. [Apache-2.0 code](https://github.com/Robbyant/lingbot-va/blob/7c6ffa9bfc4b83582cafc860fab4c82cc7deeeeb/LICENSE.txt). |
 | [RynnVLA-002 / former WorldVLA](https://github.com/alibaba-damo-academy/RynnVLA-002) | Unified action and world modeling with separate visual-action and future-image evaluation paths. | The former WorldVLA repository now documents RynnVLA-002. README/model card declare Apache-2.0, but a root license file was not confirmed. [Upstream terms](https://github.com/alibaba-damo-academy/RynnVLA-002); root license not confirmed. |
+| [Unified Diffusion VLA](https://github.com/OpenHelix-Team/Unified-Diffusion-VLA) | Discrete diffusion model jointly denoising future-image and action tokens under configurable attention and masking. | Training/evaluation code and a CALVIN checkpoint; Emu3 visual/tokenizer and world-model initialization assets are separate requirements. [MIT source](https://github.com/OpenHelix-Team/Unified-Diffusion-VLA/blob/97756ccac92a99513d56000fbfe9d82b8ff1141c/LICENSE). |
 | [UniWAM](https://github.com/UniWAM/UniWAM) | Mixture-of-Transformers model connecting reasoning, future visual prediction and action generation. | Base/post-training checkpoint links; Wan and Qwen backbones plus task-specific data retain separate dependencies and terms. [Apache-2.0 code](https://github.com/UniWAM/UniWAM/blob/7f378850b3e39151c4554475351751bfa7f25511/LICENSE). |
 
 ## Latent dynamics and planning
@@ -37,6 +42,7 @@ Categories distinguish models that jointly produce actions and predicted futures
 |---|---|---|
 | [DINO-WM](https://github.com/gaoyuezhou/dino_wm) | Learns action-conditioned visual-feature dynamics and optimizes action sequences toward image goals. | Training/planning code and data links; goal-image planning is distinct from language-conditioned action generation. [MIT code](https://github.com/gaoyuezhou/dino_wm/blob/0a9492fa12044b852ae9e001cc74604b79c8bb0c/LICENSE). |
 | [DreamerV3](https://github.com/danijar/dreamerv3) | World-model reinforcement learning that learns a policy using imagined latent trajectories. | Training implementation; an environment-specific agent must be trained. It is not a pretrained language-conditioned robot policy. [MIT code](https://github.com/danijar/dreamerv3/blob/e01491fad6434b2245a3b8ca201dd7faedcc458c/LICENSE). |
+| [JEPA-WMs](https://github.com/facebookresearch/jepa-wms) | Action-conditioned joint-embedding world models for physical planning with environment-specific pretrained predictors and baselines. | Source, dataset/model links and planning evaluation tools; root project and reviewed checkpoint card use noncommercial terms. [CC BY-NC 4.0](https://github.com/facebookresearch/jepa-wms/blob/13cf1d9c7e476f53c17714d2e0f1dc239a883ce0/LICENSE). |
 | [TD-MPC2](https://github.com/nicklashansen/tdmpc2) | Latent-dynamics learning with model-predictive control for continuous actions. | Training/evaluation code and model index; checkpoint task domains, state inputs and action spaces must match. [MIT code](https://github.com/nicklashansen/tdmpc2/blob/332f19e4aba4bffe2dc736f45ea7f7bdc585903a/LICENSE). |
 | [V-JEPA 2](https://github.com/facebookresearch/vjepa2) | Predictive video representations with an action-conditioned model for robot planning. | Checkpoint links and V-JEPA 2-AC documentation; distinguish the video encoder from the action-conditioned planning setup. Inspect model-specific terms. [MIT code](https://github.com/facebookresearch/vjepa2/blob/204698b45b3712590f06245fbfba32d3be539812/LICENSE). |
 
@@ -45,6 +51,7 @@ Categories distinguish models that jointly produce actions and predicted futures
 | Project · official source | What it provides | Available artifacts and conditions |
 |---|---|---|
 | [GAWM](https://github.com/gaoxiang12/ga-wm) | Task-conditioned future visual-feature prediction feeding an action-chunk decoder. | LIBERO and RoboTwin checkpoint links; the documented predictor is task-conditioned, so it is not a candidate-action dynamics simulator. [MIT code](https://github.com/gaoxiang12/ga-wm/blob/662e6d5c81194248156d139089716f3addcbc7ca/LICENSE). |
+| [HiF-VLA](https://github.com/OpenHelix-Team/HiF-VLA) | Motion-representation policy combining hindsight dynamics and foresight reasoning with robot action generation. | Task-specific LIBERO/CALVIN checkpoints and trajectory-ID training data; benchmark policies are independently trained artifacts. [MIT source](https://github.com/OpenHelix-Team/HiF-VLA/blob/a76afc997b1924de619f6d3b288adeeb6c55dade/LICENSE). |
 
 ## World generation and simulation components
 
@@ -63,6 +70,25 @@ Categories distinguish models that jointly produce actions and predicted futures
 | Project · official source | What it provides | Available artifacts and conditions |
 |---|---|---|
 | [World-as-Prompt](https://github.com/EmbodiedCity/WAP.code) | Generates robot camera observations from appearance references, current simulator depth and a scene prompt for a frozen downstream policy. | Single-frame inference for a specific 38B RoboTwin checkpoint; separate IBQ vision tokenizer, multi-GPU memory budget and original policy are required. [Source terms](https://github.com/EmbodiedCity/WAP.code); a root license file was not confirmed. |
+
+## Runtime modes and efficient world-action policies
+
+| Project · official source | What it provides | Available artifacts and conditions |
+|---|---|---|
+| [Faster Action Models / CAE](https://github.com/AMD-AGI/faster-action-models) | World-action inference optimizations and compact action experts for FastWAM and DiT4DiT workflows. | A CAE-FastWAM checkpoint is released; the reviewed model zoo marks CAE-DiT4DiT weights unreleased. Vendored baselines have separate notices. [Apache-2.0 AMD code; component notices apply](https://github.com/AMD-AGI/faster-action-models/blob/a5fa73101988870e51f04fe1e7be5da56dda3841/LICENSE). |
+| [FastWAM](https://github.com/yuantianyuan01/FastWAM) | World-action policy implementation with optional future imagination and action-only inference modes. | LIBERO/RoboTwin code, checkpoint/statistics links and LeRobot v3 data support; runtime imagination and compile flags affect cost and behavior. [MIT source](https://github.com/yuantianyuan01/FastWAM/blob/7faa71108368fbb3b6885649f112af607427a2d4/LICENSE). |
+
+## Predictive representation supervision for policies
+
+| Project · official source | What it provides | Available artifacts and conditions |
+|---|---|---|
+| [frappe](https://github.com/OpenHelix-Team/frappe) | Generalist robot policy training augmented by multiple future visual-representation alignment objectives. | RoboTwin training/evaluation code and checkpoint collection links; numerous frozen visual/text/backbone assets are downloaded separately. [Source terms](https://github.com/OpenHelix-Team/frappe); a root license file was not confirmed. |
+
+## World-model-generated experience
+
+| Project · official source | What it provides | Available artifacts and conditions |
+|---|---|---|
+| [GR00T-Dreams](https://github.com/NVIDIA/GR00T-Dreams) | Workflow for adapting video world models, generating synthetic robot videos and extracting action labels with inverse dynamics. | Reference architecture, video-model adaptation instructions and LeRobot conversion code; pretrained world/IDM assets are separate. [Apache-2.0 workflow source](https://github.com/NVIDIA/GR00T-Dreams/blob/ec3881d44545016871997f8e17dd15f1d792e91d/LICENSE). |
 
 ## Choosing a resource
 

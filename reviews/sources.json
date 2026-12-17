@@ -271,6 +271,231 @@
         "url": "https://huggingface.co/EmbodiedCity/WAP/raw/f233923daed6b554fa2c3070f49c6eddf3c445de/README.md",
         "sha256": "fe7395bdccb57aa255e3218debeff7a8ea53d19b7a5ba89b222857cc9abb7eab"
       }
+    },
+    {
+      "project": "Cosmos Policy",
+      "category": "Joint world and action models",
+      "repository": "https://github.com/NVlabs/cosmos-policy",
+      "sourceRevision": "18a2accadf4e7a3531e56754102af5a24d2316da",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/README.md",
+          "sha256": "d2abd5f64eb132b6eddaaf3e4ccd8c6ee6c905aa6f1810b004cae32c88228ca5"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/LICENSE",
+          "sha256": "7382b1cf711e7a7c7af9816e0e07b49b91e7149b7c6d347225f98800fcb1f1c2"
+        },
+        {
+          "path": "SETUP.md",
+          "url": "https://github.com/NVlabs/cosmos-policy/blob/18a2accadf4e7a3531e56754102af5a24d2316da/SETUP.md",
+          "sha256": "fa8b4f70a259e3c514eefb80f32e5b174a9337ca2019c248ff346dcf3428026d"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "FastWAM",
+      "category": "Runtime modes and efficient world-action policies",
+      "repository": "https://github.com/yuantianyuan01/FastWAM",
+      "sourceRevision": "7faa71108368fbb3b6885649f112af607427a2d4",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/yuantianyuan01/FastWAM/blob/7faa71108368fbb3b6885649f112af607427a2d4/README.md",
+          "sha256": "1fbad9ad9407d54a224864a10ec9576fa731e4a8f291bc9a7e28f545647fef2a"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/yuantianyuan01/FastWAM/blob/7faa71108368fbb3b6885649f112af607427a2d4/LICENSE",
+          "sha256": "8379dddfbbb1154ad9cc57f008f1f8d4a8d26c3de99bd6b36aa4d8067888aa92"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "yuanty/fastwam",
+        "commit": "8eaceeb24c3cc92ff2a9c9a9d266a4941b836705",
+        "gated": false,
+        "license": null,
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/yuanty/fastwam/raw/8eaceeb24c3cc92ff2a9c9a9d266a4941b836705/README.md",
+        "sha256": "3c2e3d95559517d3c81151e667928fbae263dcb6a8d1a1ac9678b4018384acdb"
+      }
+    },
+    {
+      "project": "Faster Action Models / CAE",
+      "category": "Runtime modes and efficient world-action policies",
+      "repository": "https://github.com/AMD-AGI/faster-action-models",
+      "sourceRevision": "a5fa73101988870e51f04fe1e7be5da56dda3841",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/AMD-AGI/faster-action-models/blob/a5fa73101988870e51f04fe1e7be5da56dda3841/README.md",
+          "sha256": "d065f7751ffc1075157e7732f6e31a4f0674bd437c1f01393de7c64ea6a1f780"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/AMD-AGI/faster-action-models/blob/a5fa73101988870e51f04fe1e7be5da56dda3841/LICENSE",
+          "sha256": "9edcf3eb96503062ab5d44a550f135248ac4000419bb9a1cc03577aeeb9152da"
+        },
+        {
+          "path": "MODEL_ZOO.md",
+          "url": "https://github.com/AMD-AGI/faster-action-models/blob/a5fa73101988870e51f04fe1e7be5da56dda3841/MODEL_ZOO.md",
+          "sha256": "cf8165d6872d877a854cf0b3632fec3aac160bf6c9d9441b3672e0692463db69"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "amd/CAE-FastWAM",
+        "commit": "00e05b3f7b7601c648e7c2fce380abe553db41bf",
+        "gated": false,
+        "license": "apache-2.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/amd/CAE-FastWAM/raw/00e05b3f7b7601c648e7c2fce380abe553db41bf/README.md",
+        "sha256": "41a834da72a00735a1e5acba20ec25388c97298acec6373c2e99086e8a53d64f"
+      }
+    },
+    {
+      "project": "Unified Diffusion VLA",
+      "category": "Joint world and action models",
+      "repository": "https://github.com/OpenHelix-Team/Unified-Diffusion-VLA",
+      "sourceRevision": "97756ccac92a99513d56000fbfe9d82b8ff1141c",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/OpenHelix-Team/Unified-Diffusion-VLA/blob/97756ccac92a99513d56000fbfe9d82b8ff1141c/README.md",
+          "sha256": "c4e691aab9255d314b987783e659b410cc39f209a4b342b6b3f4731bd416d075"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/OpenHelix-Team/Unified-Diffusion-VLA/blob/97756ccac92a99513d56000fbfe9d82b8ff1141c/LICENSE",
+          "sha256": "aa63fa8fd561c169ac6c87001171c0fba2f513585e5df7e70ee53b9d6a775c6e"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "chenpyyy/UD-VLA_CALVIN-ABCD",
+        "commit": "2a7bea4a9d084ac97e36ed44335cede46ccb1d86",
+        "gated": false,
+        "license": "mit",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/chenpyyy/UD-VLA_CALVIN-ABCD/raw/2a7bea4a9d084ac97e36ed44335cede46ccb1d86/README.md",
+        "sha256": "79ba482f5008d90e6db372d34957b6b95ecd8991c95d592ef2bddb7ab355aba9"
+      }
+    },
+    {
+      "project": "HiF-VLA",
+      "category": "Future-feature-conditioned policies",
+      "repository": "https://github.com/OpenHelix-Team/HiF-VLA",
+      "sourceRevision": "a76afc997b1924de619f6d3b288adeeb6c55dade",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/OpenHelix-Team/HiF-VLA/blob/a76afc997b1924de619f6d3b288adeeb6c55dade/README.md",
+          "sha256": "31f4448886870598ab76fd05bfcfe31b61008e0e5dbe830329a87e373449ea66"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/OpenHelix-Team/HiF-VLA/blob/a76afc997b1924de619f6d3b288adeeb6c55dade/LICENSE",
+          "sha256": "7ff00488be8c791752fc8cd9281718f47a2a45a228126cf08ddbbc81ceeaab79"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "minnielin/hifvla-libero-long",
+        "commit": "f9ca2b61cc3fc25b69540fd12a2f8456319d0bde",
+        "gated": false,
+        "license": "mit",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/minnielin/hifvla-libero-long/raw/f9ca2b61cc3fc25b69540fd12a2f8456319d0bde/README.md",
+        "sha256": "0a11bc84ae6bc20f391b3fa467618f85cf656b05760cff6ae204d95e0da26895"
+      }
+    },
+    {
+      "project": "frappe",
+      "category": "Predictive representation supervision for policies",
+      "repository": "https://github.com/OpenHelix-Team/frappe",
+      "sourceRevision": "bc97186b9fe0c88ad1b450e1c571ac6ffcdb9c11",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "readme.md",
+          "url": "https://github.com/OpenHelix-Team/frappe/blob/bc97186b9fe0c88ad1b450e1c571ac6ffcdb9c11/readme.md",
+          "sha256": "4f1f449dea1acefe9b1b4fc82e623ce0396e4cb5a934afe35e2d85762de67209"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "GR00T-Dreams",
+      "category": "World-model-generated experience",
+      "repository": "https://github.com/NVIDIA/GR00T-Dreams",
+      "sourceRevision": "ec3881d44545016871997f8e17dd15f1d792e91d",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/NVIDIA/GR00T-Dreams/blob/ec3881d44545016871997f8e17dd15f1d792e91d/README.md",
+          "sha256": "74c88e3f91fa9db213abc8a6ae9c85d2bf2ad56adbadf95f51156c75ed64650c"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/NVIDIA/GR00T-Dreams/blob/ec3881d44545016871997f8e17dd15f1d792e91d/LICENSE",
+          "sha256": "ea95edd681ab2b5d33ecb6b0fc1b2f8e70556c9ad11fc266da13734f8ab51c61"
+        },
+        {
+          "path": "reference_architecture/reference_architecture.md",
+          "url": "https://github.com/NVIDIA/GR00T-Dreams/blob/ec3881d44545016871997f8e17dd15f1d792e91d/reference_architecture/reference_architecture.md",
+          "sha256": "8d08bf7c910bd731c6f60176080da509a0ad597cc6b1fac5246e48a637bb1815"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "JEPA-WMs",
+      "category": "Latent dynamics and planning",
+      "repository": "https://github.com/facebookresearch/jepa-wms",
+      "sourceRevision": "13cf1d9c7e476f53c17714d2e0f1dc239a883ce0",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/facebookresearch/jepa-wms/blob/13cf1d9c7e476f53c17714d2e0f1dc239a883ce0/README.md",
+          "sha256": "6a506526d12ec42ced7115162ad137dafb5d8ab4253cdbe788754bb300e4c944"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/facebookresearch/jepa-wms/blob/13cf1d9c7e476f53c17714d2e0f1dc239a883ce0/LICENSE",
+          "sha256": "1b0556efdc7e72b17b706c041002c6cdc1e0aa257f5e5676ea0f887b2f0854ec"
+        },
+        {
+          "path": "THIRD-PARTY-LICENSES.md",
+          "url": "https://github.com/facebookresearch/jepa-wms/blob/13cf1d9c7e476f53c17714d2e0f1dc239a883ce0/THIRD-PARTY-LICENSES.md",
+          "sha256": "0f1abb76162518fa228cbb3cf704f8cd46bab4cff6f4b208fea878bb7c3501bc"
+        }
+      ],
+      "reviewPath": "reviews/2026-12-17-round-2.md",
+      "modelCard": {
+        "model": "facebook/jepa-wms",
+        "commit": "9b9c41ef249466630dbf1a20e78391865d07b3b9",
+        "gated": false,
+        "license": "cc-by-nc-4.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/facebook/jepa-wms/raw/9b9c41ef249466630dbf1a20e78391865d07b3b9/README.md",
+        "sha256": "af6ced654e1123ac9a3bc17c9397003236e7acbeea5033c958afa94408e4f3bf"
+      }
     }
   ]
 }
