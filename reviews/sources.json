@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-17",
+  "reviewedAt": "2026-12-19",
   "method": "Official source and selected artifact-card inspection; no independent execution",
   "projects": [
     {
@@ -230,7 +230,7 @@
     },
     {
       "project": "UnifoLM-WMA-0",
-      "category": "Resources with noncommercial terms",
+      "category": "Joint world and action models",
       "repository": "https://github.com/unitreerobotics/unifolm-world-model-action",
       "sourceRevision": "3e198de68de55f93f24b3ad623dd499390aaee45",
       "defaultBranch": "main",
@@ -244,8 +244,35 @@
           "path": "LICENSE",
           "url": "https://github.com/unitreerobotics/unifolm-world-model-action/blob/3e198de68de55f93f24b3ad623dd499390aaee45/LICENSE",
           "sha256": "ca08f1b921733a34841bec5d6d58933e489c1f5c79389e2c633197c255a874ef"
+        },
+        {
+          "path": "scripts/evaluation/world_model_interaction.py",
+          "url": "https://github.com/unitreerobotics/unifolm-world-model-action/blob/3e198de68de55f93f24b3ad623dd499390aaee45/scripts/evaluation/world_model_interaction.py",
+          "sha256": "c0846f061c4e361f4bbd456e9e615d77630f2dd93ba37758a1c35af7d305e571"
+        },
+        {
+          "path": "scripts/run_world_model_interaction.sh",
+          "url": "https://github.com/unitreerobotics/unifolm-world-model-action/blob/3e198de68de55f93f24b3ad623dd499390aaee45/scripts/run_world_model_interaction.sh",
+          "sha256": "fdf0e6f90178a0bbd4279c3388fa04ffc4531e80af82521ca649ce2746a68cad"
+        },
+        {
+          "path": "scripts/run_real_eval_server.sh",
+          "url": "https://github.com/unitreerobotics/unifolm-world-model-action/blob/3e198de68de55f93f24b3ad623dd499390aaee45/scripts/run_real_eval_server.sh",
+          "sha256": "11564f4b556211b9377863e9bb5d1283bc461d0d833171c3229e4caec98ae69e"
         }
-      ]
+      ],
+      "modelCard": {
+        "model": "unitreerobotics/UnifoLM-WMA-0-Dual",
+        "commit": "88e73c19d72bead94da3d7fc2433ade6d468167c",
+        "gated": false,
+        "license": "apache-2.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/unitreerobotics/UnifoLM-WMA-0-Dual/raw/88e73c19d72bead94da3d7fc2433ade6d468167c/README.md",
+        "sha256": "78cd904ae870df6a89cca67e9116af22314867e77506d1f62da07a85fb88809f"
+      },
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md"
     },
     {
       "project": "World-as-Prompt",
@@ -524,7 +551,7 @@
     },
     {
       "project": "GE-Sim V2",
-      "category": "World generation and simulation components",
+      "category": "Robot action-conditioned simulation",
       "repository": "https://github.com/AgibotTech/GE-Sim-V2",
       "sourceRevision": "508c60f1a737a54ad2aaa974e63489c7f0c1b1a2",
       "defaultBranch": "main",
@@ -554,7 +581,7 @@
     },
     {
       "project": "Ctrl-World",
-      "category": "World generation and simulation components",
+      "category": "Robot action-conditioned simulation",
       "repository": "https://github.com/Robert-gyj/Ctrl-World",
       "sourceRevision": "99fb20683fd79dfa6d0c6feb9d49c6c55eecd50d",
       "defaultBranch": "main",
@@ -596,6 +623,330 @@
         }
       ],
       "reviewPath": "reviews/2026-12-17-round-2.md"
+    },
+    {
+      "project": "minWM",
+      "category": "Interactive video world models",
+      "repository": "https://github.com/shengshu-ai/minWM",
+      "sourceRevision": "2a54f4da5ffc9676c02bb61aa1a2cb22a52a84ff",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/shengshu-ai/minWM/blob/2a54f4da5ffc9676c02bb61aa1a2cb22a52a84ff/README.md",
+          "sha256": "ec1c84b416c8cd4f630fd7c973c5609eadcae210f5e8b0d72ef827150e60b164"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/shengshu-ai/minWM/blob/2a54f4da5ffc9676c02bb61aa1a2cb22a52a84ff/LICENSE",
+          "sha256": "ab660cbc19b86d64a298cdd54c397ecbaaeb30c576f297d2efffc0cc1715ac1f"
+        },
+        {
+          "path": "THIRD_PARTY_LICENSES.md",
+          "url": "https://github.com/shengshu-ai/minWM/blob/2a54f4da5ffc9676c02bb61aa1a2cb22a52a84ff/THIRD_PARTY_LICENSES.md",
+          "sha256": "fdb742dd16daf4d79042db991b5de9c85d5048ebeef3877c6a17ffa6f54f6b74"
+        },
+        {
+          "path": "configs/wan21/action2v/README.md",
+          "url": "https://github.com/shengshu-ai/minWM/blob/2a54f4da5ffc9676c02bb61aa1a2cb22a52a84ff/configs/wan21/action2v/README.md",
+          "sha256": "3e1f51a5d3621a6b18073e6f3eb0287413c79f3948d7f14f2d4615a342a12f7b"
+        }
+      ],
+      "modelCard": {
+        "model": "MIN-Lab/minWM",
+        "commit": "02cf0a0c8692119ae81bbd75e91e5dd93e5617f7",
+        "gated": false,
+        "license": "mit",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/MIN-Lab/minWM/raw/02cf0a0c8692119ae81bbd75e91e5dd93e5617f7/README.md",
+        "sha256": "5dc5a866eb744d2b01172f902abcb482d53228957dd9c1c6add29ea7555c957b"
+      },
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://arxiv.org/abs/2605.30263"
+    },
+    {
+      "project": "HY-WorldPlay",
+      "category": "Interactive video world models",
+      "repository": "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
+      "sourceRevision": "033ec318b275c5db8130459a964a1d6206f0bcab",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/033ec318b275c5db8130459a964a1d6206f0bcab/README.md",
+          "sha256": "868e2111930f50812ee56730728b345481960ee7a71e182f567b07faabe4cc6f"
+        },
+        {
+          "path": "License.txt",
+          "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/033ec318b275c5db8130459a964a1d6206f0bcab/License.txt",
+          "sha256": "c038acb649a9aece96655eada59e94f99bd8beddac0e1c85226582f354e676c6"
+        }
+      ],
+      "modelCard": {
+        "model": "tencent/HY-WorldPlay",
+        "commit": "f4c29235647707b571479a69b569e4166f9f5bf8",
+        "gated": false,
+        "license": "other",
+        "licenseName": "tencent-hy-worldplay-community",
+        "licenseLink": "https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/main/License.txt",
+        "url": "https://huggingface.co/tencent/HY-WorldPlay/raw/f4c29235647707b571479a69b569e4166f9f5bf8/README.md",
+        "sha256": "53e9bde287f4e712bbdf0ef667902757796231230a4cda676a20315491100abe"
+      },
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://arxiv.org/abs/2512.14614"
+    },
+    {
+      "project": "LingBot-World 2.0",
+      "category": "Interactive video world models",
+      "repository": "https://github.com/Robbyant/lingbot-world-v2",
+      "sourceRevision": "1895d300d8ac936401689b26389f51cbd36530eb",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/README.md",
+          "sha256": "d565b9663c73e59fef469ddda7ce4ec4c3c695a0399a30ed19638b34acabad15"
+        },
+        {
+          "path": "LICENSE.txt",
+          "url": "https://github.com/Robbyant/lingbot-world-v2/blob/1895d300d8ac936401689b26389f51cbd36530eb/LICENSE.txt",
+          "sha256": "9e502ba75fd0fd30cea5497b438a4bc12f07f02bc932a7a6041fd6a18b8f46a0"
+        }
+      ],
+      "modelCard": {
+        "model": "robbyant/lingbot-world-v2-1.3b-causal-fast",
+        "commit": "7e36a5f919f86cb4255cc9bfc30adb44963fbde1",
+        "gated": false,
+        "license": "cc-by-nc-sa-4.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/robbyant/lingbot-world-v2-1.3b-causal-fast/raw/7e36a5f919f86cb4255cc9bfc30adb44963fbde1/README.md",
+        "sha256": "a6f94880047e35fe1b2df43934396937365ef116ee8fe3e754737130411ebddb"
+      },
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://arxiv.org/abs/2607.07534"
+    },
+    {
+      "project": "DreamDojo",
+      "category": "Robot action-conditioned simulation",
+      "repository": "https://github.com/NVIDIA/DreamDojo",
+      "sourceRevision": "02f119b759d5c7f84a399fdeea3c6e82e7ed6cff",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/NVIDIA/DreamDojo/blob/02f119b759d5c7f84a399fdeea3c6e82e7ed6cff/README.md",
+          "sha256": "282a66f968095ca8482176cfd027d7602379ff646885dd9a42ac8e485d375015"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/NVIDIA/DreamDojo/blob/02f119b759d5c7f84a399fdeea3c6e82e7ed6cff/LICENSE",
+          "sha256": "7382b1cf711e7a7c7af9816e0e07b49b91e7149b7c6d347225f98800fcb1f1c2"
+        },
+        {
+          "path": "docs/EVAL.md",
+          "url": "https://github.com/NVIDIA/DreamDojo/blob/02f119b759d5c7f84a399fdeea3c6e82e7ed6cff/docs/EVAL.md",
+          "sha256": "d00ae1e69aebe14940a283a8e24db0955a13f8786def84ac66f49456887cf482"
+        },
+        {
+          "path": "docs/DISTILL.md",
+          "url": "https://github.com/NVIDIA/DreamDojo/blob/02f119b759d5c7f84a399fdeea3c6e82e7ed6cff/docs/DISTILL.md",
+          "sha256": "c8ef7e6c3c62dee107aa47156d2f34228a2f560f8a3a20f36e3817e5bc1f4504"
+        }
+      ],
+      "modelCard": {
+        "model": "nvidia/DreamDojo",
+        "commit": "89d029e10816d2995d700cb8ba06f171e0504203",
+        "gated": false,
+        "license": "other",
+        "licenseName": "nvidia-open-model-license",
+        "licenseLink": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/",
+        "url": "https://huggingface.co/nvidia/DreamDojo/raw/89d029e10816d2995d700cb8ba06f171e0504203/README.md",
+        "sha256": "6ddc5dd43b8636929712a65cec99e1167c044e635884e9b6c88e2569dc09f4c5"
+      },
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://arxiv.org/abs/2602.06949"
+    },
+    {
+      "project": "RynnWorld-Teleop",
+      "category": "Robot action-conditioned simulation",
+      "repository": "https://github.com/alibaba-damo-academy/RynnWorld-Teleop",
+      "sourceRevision": "e0f4780fac1f2242444ee3f14faf1b75a0d272fa",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/alibaba-damo-academy/RynnWorld-Teleop/blob/e0f4780fac1f2242444ee3f14faf1b75a0d272fa/README.md",
+          "sha256": "b440a1b56e57fa6b434183ea3311dd5440a8b45b82ceaae94742f39cf7f1d045"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/alibaba-damo-academy/RynnWorld-Teleop/blob/e0f4780fac1f2242444ee3f14faf1b75a0d272fa/LICENSE",
+          "sha256": "481ceff40ace120c8d9327e422091701bc679a73d5cade41ae28fa52c0947a00"
+        }
+      ],
+      "modelCard": {
+        "model": "Alibaba-DAMO-Academy/RynnWorld-Teleop-Causal",
+        "commit": "b7bdf02f6f19f57a424bae80a71f48e58dbdb4de",
+        "gated": false,
+        "license": "apache-2.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/Alibaba-DAMO-Academy/RynnWorld-Teleop-Causal/raw/b7bdf02f6f19f57a424bae80a71f48e58dbdb4de/README.md",
+        "sha256": "775874564d130260730094d6fcc3aa64c96b2026f54e4b31f330064d622f57ee"
+      },
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://arxiv.org/abs/2607.06558"
+    },
+    {
+      "project": "Motus",
+      "category": "Joint world and action models",
+      "repository": "https://github.com/thu-ml/Motus",
+      "sourceRevision": "88f6fe30c62af033874b0a2e48ad1cbdaf12cfdf",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/thu-ml/Motus/blob/88f6fe30c62af033874b0a2e48ad1cbdaf12cfdf/README.md",
+          "sha256": "2fef8b2dfe6a6ed8761e14bdaab1f8443434d76031b47c8ff4d2ab5ab5f5d2bc"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/thu-ml/Motus/blob/88f6fe30c62af033874b0a2e48ad1cbdaf12cfdf/LICENSE",
+          "sha256": "db4a279c8b8368623d40380fc570a48e30001c96ee5521cd5f5c4e0e86aae312"
+        },
+        {
+          "path": "INFERENCE.md",
+          "url": "https://github.com/thu-ml/Motus/blob/88f6fe30c62af033874b0a2e48ad1cbdaf12cfdf/INFERENCE.md",
+          "sha256": "1b4f76325a4c1344e0861b0ab2fbe7f6436339d4ee4824c801f2ae9d9731c49f"
+        }
+      ],
+      "modelCard": {
+        "model": "motus-robotics/Motus_robotwin2",
+        "commit": "ab74bc214f7fc5952c85198e062c5f8bf1dc47a7",
+        "gated": false,
+        "license": "apache-2.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/motus-robotics/Motus_robotwin2/raw/ab74bc214f7fc5952c85198e062c5f8bf1dc47a7/README.md",
+        "sha256": "d48954eafd6ae3147397db161248dab1b13ba9a2aef984429e5c8debfe462c9a"
+      },
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://arxiv.org/abs/2512.13030"
+    },
+    {
+      "project": "RepWAM",
+      "category": "Joint world and action models",
+      "repository": "https://github.com/wdrink/RepWAM",
+      "sourceRevision": "937fa3d10506aca864f6457bf7057cc3d96d1b58",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/wdrink/RepWAM/blob/937fa3d10506aca864f6457bf7057cc3d96d1b58/README.md",
+          "sha256": "8198fe402432fa5742b4b9a659cd623d9b43e03a040bdb3f50156ee14226e0cf"
+        },
+        {
+          "path": "LICENSE.txt",
+          "url": "https://github.com/wdrink/RepWAM/blob/937fa3d10506aca864f6457bf7057cc3d96d1b58/LICENSE.txt",
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "evaluation/robotwin/eval_polict_client_openpi.py",
+          "url": "https://github.com/wdrink/RepWAM/blob/937fa3d10506aca864f6457bf7057cc3d96d1b58/evaluation/robotwin/eval_polict_client_openpi.py",
+          "sha256": "ebd3bd26fc84f37a03305c8dead77bf8bedd0fa7d0b7cfe2fe2d89d3b91f89b4"
+        }
+      ],
+      "modelListing": {
+        "model": "Robbyant-Research/repwam1.3b_robotwin2.0_ft",
+        "commit": "dc49561a676d0b5bf03134b7baef2afe21801660",
+        "url": "https://huggingface.co/Robbyant-Research/repwam1.3b_robotwin2.0_ft/tree/dc49561a676d0b5bf03134b7baef2afe21801660",
+        "cardAvailable": false
+      },
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://arxiv.org/abs/2606.13674"
+    },
+    {
+      "project": "DiT4DiT",
+      "category": "Future-feature-conditioned policies",
+      "repository": "https://github.com/Mondo-Robotics/DiT4DiT",
+      "sourceRevision": "25f75d84d8a3300d11f7c15f9db88f41de7d8398",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/Mondo-Robotics/DiT4DiT/blob/25f75d84d8a3300d11f7c15f9db88f41de7d8398/README.md",
+          "sha256": "6db1c0c2ab9526b18cd1873483388dd1171cd38b7687bd56e772498eaf19dbf2"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/Mondo-Robotics/DiT4DiT/blob/25f75d84d8a3300d11f7c15f9db88f41de7d8398/LICENSE",
+          "sha256": "1fe199c80d2ba8f826fc55a4ae77d745cd236ddd18a66a56e832854e700bc3c8"
+        }
+      ],
+      "modelCard": {
+        "model": "mondo-robotics/dit4dit-model",
+        "commit": "46237aebd3df427fcfb6a8ddc5ba5a3ab7b04a44",
+        "gated": false,
+        "license": "apache-2.0",
+        "licenseName": null,
+        "licenseLink": null,
+        "url": "https://huggingface.co/mondo-robotics/dit4dit-model/raw/46237aebd3df427fcfb6a8ddc5ba5a3ab7b04a44/README.md",
+        "sha256": "4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7"
+      },
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://arxiv.org/abs/2603.10448"
+    },
+    {
+      "project": "SmolWAM",
+      "category": "Runtime modes and efficient world-action policies",
+      "repository": "https://github.com/iitimii/SmolWAM",
+      "sourceRevision": "dde1e5bfe35c439499343c6d70e9cd32c96d0b36",
+      "defaultBranch": "main",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/iitimii/SmolWAM/blob/dde1e5bfe35c439499343c6d70e9cd32c96d0b36/README.md",
+          "sha256": "59231d044943e95d2830c06d71d2e62f5baf04255d90f831f6acb0ac2b78613f"
+        },
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/iitimii/SmolWAM/blob/dde1e5bfe35c439499343c6d70e9cd32c96d0b36/LICENSE",
+          "sha256": "7382b1cf711e7a7c7af9816e0e07b49b91e7149b7c6d347225f98800fcb1f1c2"
+        },
+        {
+          "path": "paper/smolwam.tex",
+          "url": "https://github.com/iitimii/SmolWAM/blob/dde1e5bfe35c439499343c6d70e9cd32c96d0b36/paper/smolwam.tex",
+          "sha256": "bfd56a4a316a95af63b170cd4ad69f59b395209b5e4d81901efc65af37a336f8"
+        },
+        {
+          "path": "smolwam/policy.py",
+          "url": "https://github.com/iitimii/SmolWAM/blob/dde1e5bfe35c439499343c6d70e9cd32c96d0b36/smolwam/policy.py",
+          "sha256": "cb1436ed6a40a9f701af28830be1d000f6193c9b4f9fc76bd65b8f2e81d7d8b6"
+        }
+      ],
+      "modelCard": {
+        "model": "timiiowolabi/SmolWAM",
+        "commit": "c269c6e3a9c113b2b04187daf977c09486e2eadc",
+        "gated": false,
+        "license": "other",
+        "licenseName": "nvidia-one-way-noncommercial-license",
+        "licenseLink": "LICENSE",
+        "url": "https://huggingface.co/timiiowolabi/SmolWAM/raw/c269c6e3a9c113b2b04187daf977c09486e2eadc/README.md",
+        "sha256": "622d9d40608722b2dd690db8623e71271801c0c5b6532b6d6a8821806016fb17"
+      },
+      "reviewedAt": "2026-12-19",
+      "reviewPath": "reviews/2026-12-19.md",
+      "paper": "https://github.com/iitimii/SmolWAM/blob/dde1e5bfe35c439499343c6d70e9cd32c96d0b36/paper/smolwam.pdf"
     }
   ]
 }
